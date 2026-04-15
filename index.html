@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Beautified Experience — Luxury Beauty Salon, Lekki</title>
+
+<!--
+==============================================
+  FOLDER STRUCTURE (create locally):
+  /your-project/
+    index.html          ← this file
+    /assets/
+      /video/
+        salon.mp4       ← -6815599336187705338_5.MP4
+      /images/
+        img-braids.jpg       ← IMG_2743_5.jpg  (knotless braids)
+        img-install.jpg      ← IMG_2744_5.jpg  (body wave install)
+        img-nails.jpg        ← IMG_2745_5.jpg  (nail art)
+        img-bodyw.jpg        ← IMG_2746_5.jpg  (body wave, green dress)
+        img-curly-frontal.jpg← IMG_2747_5.jpg  (curly frontal)
+        img-boho-dark.jpg    ← IMG_2750_5.jpg  (boho, dark curls)
+        img-lashes.jpg       ← IMG_2751_5.jpg  (lash close-up)
+        img-boho-gold.jpg    ← IMG_2755_5.jpg  (boho braids, golden)
+        img-promo.jpg        ← IMG_2756_5.jpg  (combo promo flyer)
+        logo.jpg             ← IMG_2757_5.JPG  (The Beautified logo)
+==============================================
+-->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- ======================================
+     LOADER
+====================================== -->
+<div id="loader">
+  <div class="loader-logo">
+    <img src="assets/images/logo.jpg" alt="The Beautified Experience">
+  </div>
+  <div class="loader-name">Beautified <span style="color:var(--gold)">Experience</span></div>
+  <div class="loader-line"></div>
+  <div class="loader-tag">Luxury Beauty · Lekki</div>
+</div>
+
+<!-- ======================================
+     NAVIGATION
+====================================== -->
+<nav id="navbar">
+  <a href="#" class="nav-brand">
+    <img src="assets/images/logo.jpg" alt="Logo" class="nav-brand-logo">
+    <span class="nav-brand-text">Beautified <span>Experience</span></span>
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#deals">Packages</a></li>
+    <li><a href="#booking">Book</a></li>
+    <li><a href="#location">Location</a></li>
+  </ul>
+
+  <a href="#booking" class="nav-book-btn">Book Now</a>
+</nav>
+
+<!-- ======================================
+     HERO — Full-width video background
+====================================== -->
+<section id="hero">
+  <!--
+    VIDEO: Place your salon video at:
+    assets/video/salon.mp4
+    Source file: -6815599336187705338_5.MP4
+  -->
+  <video id="hero-video" autoplay muted loop playsinline poster="assets/images/img-boho-gold.jpg">
+    <source src="assets/video/salon.mp4" type="video/mp4">
+    <!-- Fallback if video doesn't load -->
+  </video>
+
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <span class="hero-kicker">Lekki Phase 1 · Lagos</span>
+    <h1 class="hero-title">
+      Luxury <em>Beauty</em><br>Experience
+    </h1>
+    <p class="hero-sub">
+      Hair, Nails, Lashes &amp; Spa — All in One Place
+    </p>
+    <div class="hero-actions">
+      <a href="#booking" class="btn-gold">Book Appointment</a>
+      <a href="#services" class="btn-ghost">View Services</a>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <div class="hero-scroll-line"></div>
+    <span class="hero-scroll-label">Scroll</span>
+  </div>
+</section>
+
+<!-- ======================================
+     HOURS STRIP
+====================================== -->
+<div class="hours-strip">
+  <p>✦ Walk-Ins Welcome &nbsp;|&nbsp; Mon – Sat: 9:00 AM – 7:00 PM &nbsp;|&nbsp; 12b Utomi Aire Avenue, Lekki Phase 1 ✦</p>
+</div>
+
+<!-- ======================================
+     SERVICES
+====================================== -->
+<section id="services" class="section-pad">
+  <div class="container">
+
+    <div class="services-intro reveal">
+      <span class="eyebrow">What We Offer</span>
+      <h2 class="section-title">Our <em>Signature</em> Services</h2>
+      <p class="section-sub">
+        Every service crafted with precision, premium products, and expert hands.
+        Come in for one — leave feeling like a completely new woman.
+      </p>
+    </div>
+
+    <div class="row g-4 mt-2">
+
+      <!-- Card 1: Braiding
+           Image: img-braids.jpg (IMG_2743 — beautiful knotless braids, client looking down) -->
+      <div class="col-6 col-md-4 col-lg-3 reveal reveal-delay-1">
+        <div class="service-card">
+          <div class="service-img">
+            <img src="assets/images/img-braids.jpg" alt="Braiding" loading="lazy">
+            <span class="service-tag">Popular</span>
+          </div>
+          <div class="service-body">
+            <div class="service-name">Braiding</div>
+            <p class="service-desc">Knotless box braids, feed-ins, cornrows, and intricate styles tailored to your taste.</p>
+            <div class="service-footer">
+              <span class="service-price">From ₦25,000</span>
+              <a href="#booking" class="btn-sm-dark">Book</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: Hair Installation
+           Image: img-install.jpg (IMG_2744 — sleek body wave, Dior books background) -->
+      <div class="col-6 col-md-4 col-lg-3 reveal reveal-delay-2">
+        <div class="service-card">
+          <div class="service-img">
+            <img src="assets/images/img-install.jpg" alt="Hair Installation" loading="lazy">
+            <span class="service-tag">Best Seller</span>
+          </div>
+          <div class="service-body">
+            <div class="service-name">Hair Installation</div>
+            <p class="service-desc">Frontal & closure sew-ins, HD lace installs, and sleek finish. Looking natural is our art.</p>
+            <div class="service-footer">
+              <span class="service-price">From ₦40,000</span>
+              <a href="#booking" class="btn-sm-dark">Book</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3: Nails
+           Image: img-nails.jpg (IMG_2745 — pink/red floral nail art, very detailed) -->
+      <div class="col-6 col-md-4 col-lg-3 reveal reveal-delay-3">
+        <div class="service-card">
+          <div class="service-img">
+            <img src="assets/images/img-nails.jpg" alt="Nail Art" loading="lazy">
+          </div>
+          <div class="service-body">
+            <div class="service-name">Nail Art</div>
+            <p class="service-desc">Gel extensions, acrylics, and intricate 3D nail designs. Every nail is a statement piece.</p>
+            <div class="service-footer">
+              <span class="service-price">From ₦12,000</span>
+              <a href="#booking" class="btn-sm-dark">Book</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4: Lash Extensions
+           Image: img-lashes.jpg (IMG_2751 — close-up lash extension result) -->
+      <div class="col-6 col-md-4 col-lg-3 reveal reveal-delay-4">
+        <div class="service-card">
+          <div class="service-img">
+            <img src="assets/images/img-lashes.jpg" alt="Lash Extensions" loading="lazy">
+          </div>
+          <div class="service-body">
+            <div class="service-name">Lash Extensions</div>
+            <p class="service-desc">Classic, volume, and mega-volume sets. Wake up stunning — no mascara required.</p>
+            <div class="service-footer">
+              <span class="service-price">From ₦15,000</span>
+              <a href="#booking" class="btn-sm-dark">Book</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5: Spa Services — using a warm mood image  -->
+      <div class="col-6 col-md-4 col-lg-3 reveal reveal-delay-1">
+        <div class="service-card">
+          <div class="service-img">
+            <!-- Spa: use img-curly-frontal.jpg as placeholder (warm/relaxed mood shot) -->
+            <img src="assets/images/img-curly-frontal.jpg" alt="Spa Services" loading="lazy">
+          </div>
+          <div class="service-body">
+            <div class="service-name">Spa Services</div>
+            <p class="service-desc">Full body massages, wood sculpting, facials, and pedicures. Total relaxation, total glow.</p>
+            <div class="service-footer">
+              <span class="service-price">From ₦20,000</span>
+              <a href="#booking" class="btn-sm-dark">Book</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 6: Wigs / BCW Wigs -->
+      <div class="col-6 col-md-4 col-lg-3 reveal reveal-delay-2">
+        <div class="service-card">
+          <div class="service-img">
+            <!-- Use the body wave image — shows a wig/weave look well -->
+            <img src="assets/images/img-bodyw.jpg" alt="Wigs" loading="lazy">
+          </div>
+          <div class="service-body">
+            <div class="service-name">Wigs & BCW</div>
+            <p class="service-desc">Custom wig installs and BCW wig services. Natural-looking hairlines, perfectly laid edges.</p>
+            <div class="service-footer">
+              <span class="service-price">From ₦35,000</span>
+              <a href="#booking" class="btn-sm-dark">Book</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 7: Hair Treatment -->
+      <div class="col-6 col-md-4 col-lg-3 reveal reveal-delay-3">
+        <div class="service-card">
+          <div class="service-img">
+            <!-- Boho dark curls shows healthy, voluminous hair -->
+            <img src="assets/images/img-boho-dark.jpg" alt="Hair Treatment" loading="lazy">
+          </div>
+          <div class="service-body">
+            <div class="service-name">Hair Treatment</div>
+            <p class="service-desc">Deep conditioning, protein treatments, and scalp care. Because healthy hair is the foundation.</p>
+            <div class="service-footer">
+              <span class="service-price">From ₦8,000</span>
+              <a href="#booking" class="btn-sm-dark">Book</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 8: Ponytail -->
+      <div class="col-6 col-md-4 col-lg-3 reveal reveal-delay-4">
+        <div class="service-card">
+          <div class="service-img">
+            <img src="assets/images/img-boho-gold.jpg" alt="Ponytail" loading="lazy">
+          </div>
+          <div class="service-body">
+            <div class="service-name">Boho & Ponytail</div>
+            <p class="service-desc">Boho curls, sleek ponytails, and goddess braids. Versatile styles for every occasion.</p>
+            <div class="service-footer">
+              <span class="service-price">From ₦22,000</span>
+              <a href="#booking" class="btn-sm-dark">Book</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /row -->
+  </div>
+</section>
+
+<!-- ======================================
+     GALLERY — Instagram-style grid
+====================================== -->
+<section id="gallery" class="section-pad">
+  <div class="container">
+    <div class="d-flex flex-column flex-md-row align-items-start align-items-md-end justify-content-between mb-5">
+      <div class="reveal">
+        <span class="eyebrow">Our Work</span>
+        <h2 class="section-title">Every Look,<br><em>Crafted With Care</em></h2>
+      </div>
+      <a href="https://www.instagram.com/beautifiedwomen" target="_blank"
+         class="btn-sm-dark reveal mt-3 mt-md-0" style="align-self:flex-end">
+        View on Instagram ↗
+      </a>
+    </div>
+
+    <div class="gallery-grid">
+
+      <!-- Hero tile — largest, most impactful image first
+           img-boho-gold.jpg: boho braids with gorgeous golden curls — very visual -->
+      <div class="gallery-item gallery-item-hero reveal"
+           onclick="openLightbox('assets/images/img-boho-gold.jpg')">
+        <img src="assets/images/img-boho-gold.jpg" alt="Boho Braids" loading="lazy">
+        <div class="gallery-caption"><span>Boho Braids — Golden Curls</span></div>
+      </div>
+
+      <!-- img-braids.jpg: knotless braids, precise cornrow pattern -->
+      <div class="gallery-item reveal reveal-delay-1"
+           onclick="openLightbox('assets/images/img-braids.jpg')">
+        <img src="assets/images/img-braids.jpg" alt="Knotless Braids" loading="lazy">
+        <div class="gallery-caption"><span>Knotless Braids</span></div>
+      </div>
+
+      <!-- img-install.jpg: sleek body wave install -->
+      <div class="gallery-item reveal reveal-delay-2"
+           onclick="openLightbox('assets/images/img-install.jpg')">
+        <img src="assets/images/img-install.jpg" alt="Hair Installation" loading="lazy">
+        <div class="gallery-caption"><span>Sleek Body Wave</span></div>
+      </div>
+
+      <!-- img-bodyw.jpg: body wave, client in green dress -->
+      <div class="gallery-item reveal reveal-delay-1"
+           onclick="openLightbox('assets/images/img-bodyw.jpg')">
+        <img src="assets/images/img-bodyw.jpg" alt="Body Wave" loading="lazy">
+        <div class="gallery-caption"><span>Body Wave Install</span></div>
+      </div>
+
+      <!-- img-boho-dark.jpg: boho braids, dark curls -->
+      <div class="gallery-item reveal reveal-delay-2"
+           onclick="openLightbox('assets/images/img-boho-dark.jpg')">
+        <img src="assets/images/img-boho-dark.jpg" alt="Boho Dark Curls" loading="lazy">
+        <div class="gallery-caption"><span>Boho Dark Curls</span></div>
+      </div>
+
+      <!-- img-curly-frontal.jpg: curly frontal install -->
+      <div class="gallery-item reveal reveal-delay-3"
+           onclick="openLightbox('assets/images/img-curly-frontal.jpg')">
+        <img src="assets/images/img-curly-frontal.jpg" alt="Curly Frontal" loading="lazy">
+        <div class="gallery-caption"><span>Curly Frontal</span></div>
+      </div>
+
+      <!-- img-nails.jpg: detailed nail art -->
+      <div class="gallery-item reveal reveal-delay-4"
+           onclick="openLightbox('assets/images/img-nails.jpg')">
+        <img src="assets/images/img-nails.jpg" alt="Nail Art" loading="lazy">
+        <div class="gallery-caption"><span>Floral Nail Art</span></div>
+      </div>
+
+      <!-- img-lashes.jpg: lash close-up -->
+      <div class="gallery-item reveal reveal-delay-1"
+           onclick="openLightbox('assets/images/img-lashes.jpg')">
+        <img src="assets/images/img-lashes.jpg" alt="Lash Extensions" loading="lazy">
+        <div class="gallery-caption"><span>Lash Extensions</span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div id="lightbox">
+  <button id="lightbox-close" onclick="closeLightbox()">&times;</button>
+  <img id="lightbox-img" src="" alt="Gallery preview">
+</div>
+
+<!-- ======================================
+     WHY CHOOSE US
+====================================== -->
+<section id="why" class="section-pad">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-5 mb-5 mb-lg-0 reveal">
+        <span class="eyebrow">Why Beautified Women</span>
+        <h2 class="section-title" style="color:var(--white)">
+          The <em>Difference</em><br>is in the Details
+        </h2>
+        <p class="section-sub">
+          We don't just do hair. We create an experience from the moment you walk in to the moment you step out — looking and feeling like the woman you are.
+        </p>
+      </div>
+      <div class="col-lg-7">
+        <div class="why-grid">
+          <div class="why-card reveal reveal-delay-1">
+            <div class="why-icon">✂️</div>
+            <div class="why-title">Expert Stylists</div>
+            <p class="why-desc">Trained specialists across all our service areas — hair, nails, lashes, and spa.</p>
+          </div>
+          <div class="why-card reveal reveal-delay-2">
+            <div class="why-icon">🧴</div>
+            <div class="why-title">Premium Products</div>
+            <p class="why-desc">We source only the finest products so your look lasts longer and your hair stays healthier.</p>
+          </div>
+          <div class="why-card reveal reveal-delay-3">
+            <div class="why-icon">✦</div>
+            <div class="why-title">Hygienic Space</div>
+            <p class="why-desc">Clean, modern, and curated salon interiors. Your comfort and safety are non-negotiable.</p>
+          </div>
+          <div class="why-card reveal reveal-delay-4">
+            <div class="why-icon">💛</div>
+            <div class="why-title">Client Obsessed</div>
+            <p class="why-desc">We don't close until you're completely satisfied. Your vision is our standard.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================
+     COMBO PACKAGES / DEALS
+     Image: img-promo.jpg (IMG_2756 — the actual promo flyer with package pricing)
+====================================== -->
+<section id="deals" class="section-pad">
+  <div class="container">
+    <div class="deals-inner">
+
+      <div class="reveal">
+        <!-- The combo promo flyer image looks great as a visual anchor here -->
+        <div class="deals-img">
+          <img src="assets/images/img-promo.jpg" alt="Combo Packages Promo" loading="lazy">
+        </div>
+      </div>
+
+      <div class="reveal reveal-delay-2">
+        <span class="deals-badge">Limited Time</span>
+        <span class="eyebrow">April 13 – 30</span>
+        <h2 class="section-title">The Girls Love <em>Beautified</em></h2>
+        <p class="section-sub mb-4">
+          Bundle your services and save. These combo packages give you more glam for less spend.
+        </p>
+
+        <ul class="package-list">
+          <li class="package-item">
+            <div>
+              <span class="pkg-name">Shoulder / Bra Length Braids + Nails or Lashes</span>
+            </div>
+            <span class="pkg-price">₦50,000</span>
+          </li>
+          <li class="package-item">
+            <div>
+              <span class="pkg-name">Installation / Sew-In / Ponytail + Nails or Lashes</span>
+            </div>
+            <span class="pkg-price">₦55,000</span>
+          </li>
+          <li class="package-item">
+            <div>
+              <span class="pkg-name">Waist Length Full Braids + Nails or Lashes</span>
+            </div>
+            <span class="pkg-price">₦60,000</span>
+          </li>
+          <li class="package-item">
+            <div>
+              <span class="pkg-name">Wood Sculpting &amp; Full Body Massage</span>
+            </div>
+            <span class="pkg-price">₦40,000</span>
+          </li>
+        </ul>
+
+        <a href="#booking" class="btn-gold d-inline-block">Book a Package →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================
+     BOOKING SYSTEM
+====================================== -->
+<section id="booking" class="section-pad" style="background:var(--sand)">
+  <div class="container">
+    <div class="booking-container">
+
+      <div class="reveal mb-5">
+        <span class="eyebrow">Reserve Your Seat</span>
+        <h2 class="section-title">Book Your <em>Appointment</em></h2>
+        <p class="section-sub">No DMs. No chaos. 3 steps to confirmed.</p>
+      </div>
+
+      <!-- Step Progress -->
+      <div class="progress-track reveal" id="prog-track">
+        <div class="prog-step">
+          <div class="prog-dot active" id="dot-1">1</div>
+          <div class="prog-label">Service</div>
+        </div>
+        <div class="prog-line" id="line-1"></div>
+
+        <div class="prog-step">
+          <div class="prog-dot" id="dot-2">2</div>
+          <div class="prog-label">Location</div>
+        </div>
+        <div class="prog-line" id="line-2"></div>
+
+        <div class="prog-step">
+          <div class="prog-dot" id="dot-3">3</div>
+          <div class="prog-label">Date</div>
+        </div>
+        <div class="prog-line" id="line-3"></div>
+
+        <div class="prog-step">
+          <div class="prog-dot" id="dot-4">4</div>
+          <div class="prog-label">Time</div>
+        </div>
+        <div class="prog-line" id="line-4"></div>
+
+        <div class="prog-step">
+          <div class="prog-dot" id="dot-5">5</div>
+          <div class="prog-label">Confirm</div>
+        </div>
+      </div>
+
+      <!-- BOOKING FORM STEPS -->
+      <div id="booking-form">
+
+        <!-- ── STEP 1: Service ── -->
+        <div class="step active" id="step-1">
+          <h3 class="step-heading">What are you coming in for?</h3>
+          <p class="step-hint">Select a service to continue</p>
+
+          <div class="svc-grid" id="svc-grid">
+            <div class="svc-tile" data-svc="Braiding" data-price="From ₦25,000" onclick="pickService(this)">
+              <span class="svc-tile-icon">💆‍♀️</span>
+              <span class="svc-tile-name">Braiding</span>
+              <span class="svc-tile-price">From ₦25k</span>
+            </div>
+            <div class="svc-tile" data-svc="Hair Installation" data-price="From ₦40,000" onclick="pickService(this)">
+              <span class="svc-tile-icon">👸</span>
+              <span class="svc-tile-name">Hair Install</span>
+              <span class="svc-tile-price">From ₦40k</span>
+            </div>
+            <div class="svc-tile" data-svc="Nail Art" data-price="From ₦12,000" onclick="pickService(this)">
+              <span class="svc-tile-icon">💅</span>
+              <span class="svc-tile-name">Nails</span>
+              <span class="svc-tile-price">From ₦12k</span>
+            </div>
+            <div class="svc-tile" data-svc="Lash Extensions" data-price="From ₦15,000" onclick="pickService(this)">
+              <span class="svc-tile-icon">✨</span>
+              <span class="svc-tile-name">Lashes</span>
+              <span class="svc-tile-price">From ₦15k</span>
+            </div>
+            <div class="svc-tile" data-svc="Spa Services" data-price="From ₦20,000" onclick="pickService(this)">
+              <span class="svc-tile-icon">🧖‍♀️</span>
+              <span class="svc-tile-name">Spa</span>
+              <span class="svc-tile-price">From ₦20k</span>
+            </div>
+            <div class="svc-tile" data-svc="Wigs & BCW" data-price="From ₦35,000" onclick="pickService(this)">
+              <span class="svc-tile-icon">🪄</span>
+              <span class="svc-tile-name">Wigs</span>
+              <span class="svc-tile-price">From ₦35k</span>
+            </div>
+            <div class="svc-tile" data-svc="Hair Treatment" data-price="From ₦8,000" onclick="pickService(this)">
+              <span class="svc-tile-icon">🧴</span>
+              <span class="svc-tile-name">Treatment</span>
+              <span class="svc-tile-price">From ₦8k</span>
+            </div>
+            <div class="svc-tile" data-svc="Combo Package" data-price="From ₦50,000" onclick="pickService(this)">
+              <span class="svc-tile-icon">🎀</span>
+              <span class="svc-tile-name">Combo Deal</span>
+              <span class="svc-tile-price">From ₦50k</span>
+            </div>
+          </div>
+
+          <div class="step-nav">
+            <div></div>
+            <button class="btn-next" onclick="nextStep(2)">Continue →</button>
+          </div>
+        </div>
+
+        <!-- ── STEP 2: Location ── -->
+        <div class="step" id="step-2">
+          <h3 class="step-heading">Choose Your Location</h3>
+          <p class="step-hint">Pick the branch closest to you</p>
+
+          <div class="location-selector" id="loc-selector">
+            <div class="loc-tile" data-loc="Utomi Aire" data-addr="12b Utomi Aire Ave, Lekki Phase 1"
+                 onclick="pickLocation(this)">
+              <span class="loc-tile-icon">📍</span>
+              <span class="loc-tile-name">Lekki Phase 1</span>
+              <span class="loc-tile-addr">12b Utomi Aire Avenue<br>Lekki Phase 1, Lagos</span>
+            </div>
+            <div class="loc-tile" data-loc="Agungi" data-addr="Agungi Road, Lekki (2nd Branch)"
+                 onclick="pickLocation(this)">
+              <span class="loc-tile-icon">📍</span>
+              <span class="loc-tile-name">Agungi Branch</span>
+              <span class="loc-tile-addr">Agungi Road, Lekki<br>Lagos (2nd Location)</span>
+            </div>
+          </div>
+
+          <div class="step-nav">
+            <button class="btn-back" onclick="nextStep(1)">← Back</button>
+            <button class="btn-next" onclick="nextStep(3)">Continue →</button>
+          </div>
+        </div>
+
+        <!-- ── STEP 3: Date ── -->
+        <div class="step" id="step-3">
+          <h3 class="step-heading">Pick a Date</h3>
+          <p class="step-hint">Available dates for the next 14 days</p>
+
+          <div class="date-grid" id="date-grid"></div>
+
+          <div class="step-nav">
+            <button class="btn-back" onclick="nextStep(2)">← Back</button>
+            <button class="btn-next" onclick="nextStep(4)">Continue →</button>
+          </div>
+        </div>
+
+        <!-- ── STEP 4: Time ── -->
+        <div class="step" id="step-4">
+          <h3 class="step-heading">Select a Time Slot</h3>
+          <p class="step-hint">Available times for your chosen date</p>
+
+          <div class="time-grid" id="time-grid"></div>
+
+          <div class="step-nav">
+            <button class="btn-back" onclick="nextStep(3)">← Back</button>
+            <button class="btn-next" onclick="nextStep(5)">Continue →</button>
+          </div>
+        </div>
+
+        <!-- ── STEP 5: Details + Confirm ── -->
+        <div class="step" id="step-5">
+          <h3 class="step-heading">Confirm Your Booking</h3>
+          <p class="step-hint">Review your details, then lock it in</p>
+
+          <!-- Summary card -->
+          <div class="confirm-card">
+            <div class="confirm-row">
+              <span class="conf-label">Service</span>
+              <span class="conf-val" id="conf-svc">—</span>
+            </div>
+            <div class="confirm-row">
+              <span class="conf-label">Location</span>
+              <span class="conf-val" id="conf-loc">—</span>
+            </div>
+            <div class="confirm-row">
+              <span class="conf-label">Date</span>
+              <span class="conf-val" id="conf-date">—</span>
+            </div>
+            <div class="confirm-row">
+              <span class="conf-label">Time</span>
+              <span class="conf-val" id="conf-time">—</span>
+            </div>
+            <div class="confirm-row">
+              <span class="conf-label">Est. Price</span>
+              <span class="conf-val" id="conf-price" style="color:var(--gold)">—</span>
+            </div>
+          </div>
+
+          <!-- Client details -->
+          <div class="field">
+            <label class="field-label" for="f-name">Full Name</label>
+            <input type="text" class="field-input" id="f-name" placeholder="e.g. Chiamaka Obi">
+          </div>
+          <div class="field">
+            <label class="field-label" for="f-phone">Phone Number</label>
+            <input type="tel" class="field-input" id="f-phone" placeholder="e.g. 08012345678">
+          </div>
+          <div class="field">
+            <label class="field-label" for="f-notes">Notes (Optional)</label>
+            <textarea class="field-input" id="f-notes"
+              placeholder="Any style references, special requests, or allergies..."></textarea>
+          </div>
+
+          <!-- Payment method -->
+          <p style="font-size:0.62rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--warm-mid);margin-bottom:14px;">
+            Preferred Payment
+          </p>
+          <div class="pay-grid">
+            <div class="pay-tile chosen" onclick="pickPay(this)">
+              <span class="pay-icon">🏦</span>
+              <span class="pay-name">Bank Transfer</span>
+            </div>
+            <div class="pay-tile" onclick="pickPay(this)">
+              <span class="pay-icon">📱</span>
+              <span class="pay-name">Pay on Arrival</span>
+            </div>
+          </div>
+
+          <div class="step-nav">
+            <button class="btn-back" onclick="nextStep(4)">← Back</button>
+            <button class="btn-next"
+                    style="background:var(--gold);color:var(--dark);"
+                    onclick="confirmBooking()">
+              Confirm Booking ✓
+            </button>
+          </div>
+        </div>
+
+      </div><!-- /booking-form -->
+
+      <!-- Success State -->
+      <div id="booking-success">
+        <div class="success-ring">✓</div>
+        <h3 class="success-title">You're All Set!</h3>
+        <p class="success-body">
+          Your appointment at Beautified Women is confirmed.
+          We'll reach out on WhatsApp to send your reminder before your visit.
+        </p>
+        <span class="success-ref" id="success-ref">Booking Ref: #BW-0000</span>
+        <div>
+          <a href="https://wa.me/2348100000000" target="_blank" class="btn-gold d-inline-block">
+            💬 Message Us on WhatsApp
+          </a>
+        </div>
+      </div>
+
+    </div><!-- /booking-container -->
+  </div>
+</section>
+
+<!-- ======================================
+     TESTIMONIALS
+====================================== -->
+<section id="testimonials" class="section-pad">
+  <div class="container">
+    <div class="text-center mb-2 reveal">
+      <span class="eyebrow">Client Love</span>
+      <h2 class="section-title">What Our <em>Girls Say</em></h2>
+    </div>
+
+    <div class="testi-grid">
+      <div class="testi-card reveal reveal-delay-1">
+        <div class="testi-quote">"</div>
+        <p class="testi-text">I walked in for a simple install and left looking like a whole new person. The attention to detail here is unmatched. This is my salon for life.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">👩🏾</div>
+          <div>
+            <span class="testi-name">Adaeze M.</span>
+            <span class="testi-stars">★★★★★ &nbsp; Hair Installation</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-card reveal reveal-delay-2">
+        <div class="testi-quote">"</div>
+        <p class="testi-text">My boho braids lasted 6 weeks and still looked fresh. Everyone at work kept asking who did my hair. I don't share my secrets lol — but it's Beautified Women.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">👩🏿</div>
+          <div>
+            <span class="testi-name">Toluwa B.</span>
+            <span class="testi-stars">★★★★★ &nbsp; Boho Braids</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-card reveal reveal-delay-3">
+        <div class="testi-quote">"</div>
+        <p class="testi-text">Got the combo package — braids, nails, and lashes all in one visit. The efficiency is incredible. The salon is clean, the staff is professional. 10/10.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">👩🏾‍🦱</div>
+          <div>
+            <span class="testi-name">Chisom O.</span>
+            <span class="testi-stars">★★★★★ &nbsp; Combo Package</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================
+     LOCATION & CONTACT
+====================================== -->
+<section id="location" class="section-pad" style="background:var(--white)">
+  <div class="container">
+    <div class="location-wrap">
+
+      <div class="map-block reveal">
+        <div class="map-placeholder-inner">
+          <span class="map-pin">📍</span>
+          <p>
+            <strong style="color:var(--dark);display:block;font-size:0.85rem;margin-bottom:8px;">
+              Two Locations in Lekki
+            </strong>
+            12b Utomi Aire Avenue<br>Lekki Phase 1, Lagos<br><br>
+            Agungi Road, Lekki<br>Lagos (2nd Branch)
+          </p>
+        </div>
+        <!--
+          OPTIONAL: Replace above with Google Maps embed:
+          <iframe src="https://maps.google.com/maps?q=12b+Utomi+Aire+Ave+Lekki&output=embed"
+                  width="100%" height="300" style="border:0;" loading="lazy"></iframe>
+        -->
+      </div>
+
+      <div class="reveal reveal-delay-2">
+        <span class="eyebrow">Find Us</span>
+        <h2 class="section-title">Visit <em>Either</em> Branch</h2>
+
+        <div class="location-branches">
+          <div class="branch-card">
+            <span class="branch-badge">Main Branch</span>
+            <div class="branch-name">Lekki Phase 1</div>
+            <p class="branch-addr">12b Utomi Aire Avenue<br>Lekki Phase 1, Lagos<br>Mon – Sat: 9:00 AM – 7:00 PM</p>
+          </div>
+          <div class="branch-card">
+            <span class="branch-badge" style="background:var(--dark);color:var(--white)">2nd Location</span>
+            <div class="branch-name">Agungi Branch</div>
+            <p class="branch-addr">Agungi Road, Lekki<br>Lagos State<br>Mon – Sat: 9:00 AM – 7:00 PM</p>
+          </div>
+        </div>
+
+        <div class="contact-btns">
+          <a href="tel:+2348100000000" class="btn-call">
+            📞 &nbsp; Click to Call
+          </a>
+          <a href="https://wa.me/2348100000000" target="_blank" class="btn-wa">
+            💬 &nbsp; WhatsApp Us
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ======================================
+     FINAL CTA
+====================================== -->
+<section id="cta-final">
+  <div class="container text-center" style="position:relative;z-index:1;">
+    <span class="eyebrow reveal">Don't Wait</span>
+    <h2 class="cta-title reveal">Ready for Your<br><em>Next Glow-Up?</em></h2>
+    <p class="cta-sub reveal">Slots fill up fast. Secure yours now and step in looking like the woman you are.</p>
+    <a href="#booking" class="btn-gold reveal">Book My Appointment →</a>
+  </div>
+</section>
+
+<!-- ======================================
+     FOOTER
+====================================== -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="assets/images/logo.jpg" alt="Logo" class="footer-brand-logo">
+        <span class="footer-brand-name">Beautified <span>Women</span></span>
+      </div>
+      <ul class="footer-links-row">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#deals">Packages</a></li>
+        <li><a href="#booking">Book</a></li>
+        <li><a href="#location">Location</a></li>
+        <li><a href="https://www.instagram.com" target="_blank">Instagram</a></li>
+      </ul>
+    </div>
+    <p class="footer-bottom">
+      © 2025 Beautified Women · Lekki Phase 1 &amp; Agungi, Lagos · All rights reserved
+    </p>
+  </div>
+</footer>
+
+<!-- ======================================
+     STICKY BOOK BAR (mobile)
+====================================== -->
+<div id="sticky-bar">
+  <div class="sticky-copy">
+    <strong>Beautified Women</strong>
+    <span>Walk-ins welcome · Lekki</span>
+  </div>
+  <a href="#booking" class="sticky-btn">Book Now</a>
+</div>
+
+<!-- ======================================
+     JAVASCRIPT
+====================================== -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="assets/js/script.js"></script>
+
+</body>
+</html>
